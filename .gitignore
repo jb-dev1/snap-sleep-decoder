@@ -1,0 +1,9 @@
+# Never commit recording files or decoded output here.
+*.br1
+*.bs1
+*.dat
+*.csv
+*.img
+*.bin
+__pycache__/
+*.pyc
